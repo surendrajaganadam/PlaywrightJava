@@ -30,7 +30,7 @@ public class BaseClass {
                 browser = playwright.webkit().launch();
                 break;
             case "Chrome":
-                browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false)); //browser launch
+                browser = playwright.chromium().launch(); //browser launch
                 break;
 
 
