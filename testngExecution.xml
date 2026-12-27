@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Lebyy Shopping Automation Suite" verbose="1" parallel="classes" thread-count="3">
+    <test name="E2E flows validation" >
+        <classes>
+            <class name="TestCases.End2EndTestFlow1"></class>
+            <class name="TestCases.End2EndTestFlow2"></class>
+            <class name="TestCases.End2EndTestFlow3"></class>
+        </classes>
+    </test>
+
+</suite>
